@@ -1,9 +1,9 @@
-let employeeSalary = 25000;
+const employeeSalary = 25000;
 
 console.log("Original Salary:", employeeSalary);
 
 // Update the same variable here
-employeeSalary = 30000;
+const updatedSalary = 30000;
 
-console.log("Updated Salary:", employeeSalary);
+console.log("Updated Salary:", updatedSalary);
 
